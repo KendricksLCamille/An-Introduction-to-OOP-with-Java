@@ -13,7 +13,7 @@ import java.util.stream.Stream;
 public class QS11 {
     public static void main(String[] args) {
         int WIDTH = 200;
-        int HEIGHT = 200;
+        int HEIGHT = 100;
         int GAP = 5;
 
         var jframe = new JFrame();
