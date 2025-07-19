@@ -10,6 +10,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>Ch9_Chars_And_Str</module>
+        <module>Ch14_Guid_And_Event_Driven_Programming</module>
     </modules>
 
     <properties>
