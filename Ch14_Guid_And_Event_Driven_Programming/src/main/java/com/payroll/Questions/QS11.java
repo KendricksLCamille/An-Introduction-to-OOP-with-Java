@@ -46,8 +46,6 @@ public class QS11 {
             GetPrimes(listOfPrimes, intUserInput);
             var primesToShow = listOfPrimes.stream().limit(intUserInput);
             list.setListData(primesToShow.toArray(Integer[]::new));
-            list.setVisible(true);
-            list.repaint();
         });
 
         var horizontalJPanel = new JPanel();
