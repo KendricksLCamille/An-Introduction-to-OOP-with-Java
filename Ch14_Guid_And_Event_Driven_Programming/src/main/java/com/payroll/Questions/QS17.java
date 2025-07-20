@@ -40,7 +40,7 @@ class RandomShape extends JFrame{
     JButton createButton(Shape shape, JPanel drawPanel) {
         JButton button = new JButton(shape.name());
 
-        button.addActionListener(e -> {
+        button.addActionListener(_ -> {
             var graphic = drawPanel.getGraphics();
             var height = drawPanel.getHeight();
             var width = drawPanel.getWidth();
