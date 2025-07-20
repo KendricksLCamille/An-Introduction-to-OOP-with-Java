@@ -21,7 +21,7 @@ class Ch14MuFrame extends JFrame {
         int WIDTH = 400;
         int HEIGHT = 450;
         setSize(WIDTH, HEIGHT);
-        setBackground(Color.BLUE);
+        getContentPane().setBackground(Color.BLUE);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
     }
 }
