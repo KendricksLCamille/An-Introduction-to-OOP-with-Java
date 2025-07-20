@@ -26,26 +26,31 @@ public class QS12 {
         outputBox.print("Hello World! Again");
         outputBox.print("--- Still on same line.");
     }
+
+    protected static class OutputBox extends JFrame {
+        JTextArea textArea = new JTextArea();
+        final String LineSeparator = System.lineSeparator();
+
+        public OutputBox() {
+            setTitle("Output Box");
+            setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+
+            var panel = new JScrollPane(textArea);
+            textArea.setBackground(Color.PINK);
+            add(panel);
+        }
+        
+        public void addTextAreaMouseListener(java.awt.event.MouseListener listener) {
+            textArea.addMouseListener(listener);
+        }
+
+        public void print(String text) {
+            textArea.append(text);
+        }
+
+        public void println(String text) {
+            textArea.append(text + LineSeparator);
+        }
+    }
 }
 
-class OutputBox extends JFrame {
-    JTextArea textArea = new JTextArea();
-    final String LineSeparator = System.lineSeparator();
-
-    public OutputBox() {
-        setTitle("Output Box");
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-
-        var panel = new JScrollPane(textArea);
-        textArea.setBackground(Color.GREEN);
-        add(panel);
-    }
-
-    public void print(String text) {
-        textArea.append(text);
-    }
-
-    public void println(String text) {
-        textArea.append(text + LineSeparator);
-    }
-}
